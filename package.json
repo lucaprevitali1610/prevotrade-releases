@@ -1,0 +1,37 @@
+{
+  "name": "prevotrade",
+  "version": "1.0.1",
+  "description": "Trading Journal",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.9"
+  },
+  "devDependencies": {
+    "electron": "^25.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.prevotrade.app",
+    "productName": "PrevoTrade",
+    "publish": [{
+      "provider": "github",
+      "owner": "lucaprevitali1610",
+      "repo": "prevotrade-releases"
+    }],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}
